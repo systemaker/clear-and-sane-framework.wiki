@@ -1,5 +1,5 @@
 CLEAR AND SANE FRAMEWORK - version 0.1.0 Powered by Systemaker.com
-
+![the logo clear and sane framework](http://systemaker.com/wp-content/uploads/2014/12/clear-and-sane-logo-800.png)
 In brief, C&S framework is created for technology-related process : conception, management, development, documentation and production. It is a supporting toolset that allows engineers to communicate clearly and work better with non-technical groups like business stakeholders, beginners and final users. The C&S framework is under GNU General Public License and GNU Free Documentation License.
 
 Resources list :
@@ -8,6 +8,8 @@ Resources list :
     The Clear & Sane logo
     Icons library : 7500 unique png icons 64x64 or 2500 unique svg icons More available and updated at the source : http://openiconlibrary.sourceforge.net/ You can find more icons at this search engine : http://findicons.com/
     Diagrams templates files as starter kits ordered by those 5 domains : Context templates Structure and relationship templates Process templates View templates Procedure templates
+
+![sample diagram](http://systemaker.com/wp-content/uploads/2014/12/cs-modular-structure-diagram-1280.jpg)
 
 About Diagramming tools used :
 
